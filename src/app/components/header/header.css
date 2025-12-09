@@ -1,0 +1,26 @@
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.header-content {
+  animation: slideInUp 0.8s ease-out;
+}
+
+.header-content h1 {
+  margin: 0;
+  font-size: 48px;
+  margin-bottom: 15px;
+  animation: slideInDown 0.8s ease-out;
+  letter-spacing: 2px;
+}
+
+.header-content p {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.9;
+  animation: fadeIn 1s ease-out 0.3s backwards;
+}
